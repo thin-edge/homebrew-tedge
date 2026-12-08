@@ -2,19 +2,19 @@
 class TedgeP11ServerMain < Formula
     desc "PKCS11 service used to enable HSM support for thin-edge.io"
     homepage "https://thin-edge.io/"
-    version "2.1.1"
+    version "2.1.2-rc2+g5be24c0"
     license "Apache-2.0"
 
     depends_on "tedge" => :recommended
 
     on_macos do
         on_arm do
-            url "https://dl.cloudsmith.io/public/thinedge/tedge-main/raw/names/tedge-p11-server-macos-arm64/versions/2.1.1/tedge-p11-server.tar.gz"
-            sha256 "85462d738f91777c606396c0c35cf8069d983bee3445f9996e1836d83ddcd820"
+            url "https://dl.cloudsmith.io/public/thinedge/tedge-main/raw/names/tedge-p11-server-macos-arm64/versions/2.1.2-rc2+g5be24c0/tedge-p11-server.tar.gz"
+            sha256 "1835de6d879066d1e2b8e0088d4e7eeca992bd7f17d7d806b1c6142712ab9831"
         end
         on_intel do
-            url "https://dl.cloudsmith.io/public/thinedge/tedge-main/raw/names/tedge-p11-server-macos-amd64/versions/2.1.1/tedge-p11-server.tar.gz"
-            sha256 "5d290b63f5dc79c8f54c6f95ff2e9cea4a0462b602fe8f7fb94ee2c37d87c919"
+            url "https://dl.cloudsmith.io/public/thinedge/tedge-main/raw/names/tedge-p11-server-macos-amd64/versions/2.1.2-rc2+g5be24c0/tedge-p11-server.tar.gz"
+            sha256 "5ae23c86ea6c0a885bf6190d98c88824927ef15210520832c10d88040419c71c"
         end
     end
 
