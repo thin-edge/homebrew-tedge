@@ -2,7 +2,7 @@
 class TedgeMain < Formula
     desc "IoT Device Management"
     homepage "https://thin-edge.io/"
-    version "2.1.2-rc52+g7d8f2d7"
+    version "2.1.2-rc56+g27f5976"
     license "Apache-2.0"
 
     depends_on "mosquitto" => :optional
@@ -11,12 +11,12 @@ class TedgeMain < Formula
 
     on_macos do
         on_arm do
-            url "https://dl.cloudsmith.io/public/thinedge/tedge-main/raw/names/tedge-macos-arm64/versions/2.1.2-rc52+g7d8f2d7/tedge.tar.gz"
-            sha256 "d478b6092538971dd51ab5f0de20330fb5055920bc899d60795db114d605034d"
+            url "https://dl.cloudsmith.io/public/thinedge/tedge-main/raw/names/tedge-macos-arm64/versions/2.1.2-rc56+g27f5976/tedge.tar.gz"
+            sha256 "b0dcbc16076bd483bf478cba3966b2e46d7afe64b4061278709d05c35a0b9235"
         end
         on_intel do
-            url "https://dl.cloudsmith.io/public/thinedge/tedge-main/raw/names/tedge-macos-amd64/versions/2.1.2-rc52+g7d8f2d7/tedge.tar.gz"
-            sha256 "66b6b87e1b398e885387ed569411bc6d408ca82318ff4f63e4e20d755c0278a3"
+            url "https://dl.cloudsmith.io/public/thinedge/tedge-main/raw/names/tedge-macos-amd64/versions/2.1.2-rc56+g27f5976/tedge.tar.gz"
+            sha256 "bf8449848e953aeae017e440c0a33123281d49874887518cad17f0db4f57eb08"
         end
     end
 
